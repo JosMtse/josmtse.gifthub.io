@@ -1,1 +1,1 @@
-# jsmtse.gifthub.io
+# josmtse.gifthub.io
